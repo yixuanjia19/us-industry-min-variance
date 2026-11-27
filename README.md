@@ -1,0 +1,1 @@
+# us-industry-min-variance
